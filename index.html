@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Click&Ready</title>
+<style>body{font-family:sans-serif;max-width:700px;margin:auto;padding:16px}input,select,button{margin:4px;padding:6px}</style></head>
+<body>
+<h1>Click&Ready (staging)</h1>
+<section id="acceso">
+  <input id="email" type="email" placeholder="Email">
+  <input id="clave" type="password" placeholder="Contraseña">
+  <button id="registrar">Registrarse</button><button id="entrar">Iniciar sesión</button>
+  <button id="recuperar">Recuperar contraseña</button>
+</section>
+<p id="mensaje"></p>
+<main id="tienda" hidden>
+  <button id="salir">Cerrar sesión</button><br>
+  <input id="texto" list="opciones" placeholder="Producto o categoría"><datalist id="opciones"></datalist>
+  <span id="filtros"><select id="marca"><option value="">Todas las marcas</option></select>
+  <input id="precio" type="number" placeholder="Precio máximo"></span>
+  <ul id="resultados"></ul>
+  <h2>Carrito</h2><ul id="carrito"></ul><strong id="total"></strong>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
