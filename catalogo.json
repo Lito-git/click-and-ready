@@ -1,0 +1,7 @@
+[
+ {"id":"1","nombre":"Leche entera 1L","categoria":"Lácteos","marca":"Colun","precio":1090,"stock":20},
+ {"id":"2","nombre":"Yogur natural","categoria":"Lácteos","marca":"Soprole","precio":390,"stock":0},
+ {"id":"3","nombre":"Arroz grado 1 1kg","categoria":"Despensa","marca":"Tucapel","precio":1590,"stock":15},
+ {"id":"4","nombre":"Fideos spaghetti","categoria":"Despensa","marca":"Carozzi","precio":990,"stock":30},
+ {"id":"5","nombre":"Bebida cola 1,5L","categoria":"Bebidas","marca":"Coca-Cola","precio":1890,"stock":12}
+]
